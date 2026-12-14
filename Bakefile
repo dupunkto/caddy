@@ -11,6 +11,7 @@ REGISTRIES=(ducr.io ghcr.io)
 PLUGINS=(
   github.com/dupunkto/caddy-dns-bhosted
   github.com/caddy-dns/desec
+  github.com/mholt/caddy-ratelimit
 )
 
 build() {
